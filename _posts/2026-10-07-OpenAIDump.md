@@ -20,7 +20,14 @@ Will udpate my understsanding of the two papers above.
 
 I intentially do not mention other big results. What a strange time to be alive.
 
-Updates:
+Updates: I have completed phase 1, which is to understand the proof, moving on to Phase 2.
+
+# Phas 2: Simplifying the Proof, In Progress
+
+- Oct 21- Nov 01: I had a very busy week but managed to spend 5 hours simplifying the proof, working with ChatGPT. Understanding the messy proof helps: the column model is relatively simple, so I will keep it. The charts are the big mess and have no elegance whatsoever. My focus is to simplify this monster. So far, I've been able (of course with ChatGPT's help) to cut a large chunk of the technical details involving the monster. Still, the proof is quite complicated. Will have to put more time in. 
+
+
+# Phase 1: Understand the Proof, Done
 
 - Oct 20: I spent 3 hours consolidating my understanding of the proofs. Now that I have cut through the slop, this stage of internally processing the proof is the most exciting. There are new understandings in the proof. At the same time, there is a lot of bookkeeping of cases that is hard to internalize. I look forward to spending more time with this proof. 
 
