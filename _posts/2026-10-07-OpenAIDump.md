@@ -24,6 +24,8 @@ Updates: I have completed phase 1, which is to understand the proof, moving on t
 
 # Phas 2: Simplifying the Proof, In Progress
 
+- Dec 02: It took me a long time to find a simpler proof for the L1 embedding (with AI, of course). Now I have obtained a proof that I consider as simple as one can get with the current technology. I will be working on writing it up. I estimate the writing will take 80+ hours to integrate what I learned from this proof into the literature on planar metrics. I will not post the simplified (yet sloppy) AI proof online. But if you are still interested in seeing the simplified AI slop, send me an email. 
+
 - Oct 21- Nov 01: I had a very busy week but managed to spend 5 hours simplifying the proof, working with ChatGPT. Understanding the messy proof helps: the column model is relatively simple, so I will keep it. The charts are the big mess and have no elegance whatsoever. My focus is to simplify this monster. So far, I've been able (of course with ChatGPT's help) to cut a large chunk of the technical details involving the monster. Still, the proof is quite complicated. Will have to put more time in. 
 
 
